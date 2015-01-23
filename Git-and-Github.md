@@ -21,7 +21,7 @@ Our organization has been created with a handful of psuedo-users as members. The
 
 ## Creating a repository
 
-These are the recommended steps for creating a new repository in the [LdhssRobotics](https://github.com/LdhssRobotics) group. If you're copying an existing repository that already contains code that you want to modify, see [Cloning a repository](#Cloning%20a%20repository).
+These are the recommended steps for creating a new repository in the [LdhssRobotics](https://github.com/LdhssRobotics) group. If you're copying an existing repository that already contains code that you want to modify, see [Cloning a repository](#cloning-a-repository).
 
  1. Start process in Github. <img  src="https://github.com/LdhssRobotics/How-Tos/blob/master/images/Ravens%20Robotics%20Club.png">
 
@@ -64,7 +64,7 @@ These are the recommended steps for creating a new repository in the [LdhssRobot
 
 ## Cloning a repository
 
-_Under construction_ But while we're waiting, it's step 3 from [Creating a repository](#Creating%20a%20repository)
+_Under construction_ But while we're waiting, it's step 3 from [Creating a repository](#creating-a-repository)
 
 ## Learning about Git
 
