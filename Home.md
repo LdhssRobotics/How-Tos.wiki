@@ -1,4 +1,4 @@
 ## Welcome to the Raven Robotics How-Tos wiki!
 
-![Ravens Logo](github.com/LdhssRobotics/How-Tos/tree/master/images/ravenssilverimpact.jpg)
+![Ravens Logo](raw.githubusercontent.com/LdhssRobotics/How-Tos/master/images/ravenssilverimpact.jpg)
 
