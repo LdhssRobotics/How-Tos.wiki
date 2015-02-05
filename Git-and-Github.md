@@ -64,7 +64,21 @@ These are the recommended steps for creating a new repository in the [LdhssRobot
 
 ## Cloning a repository
 
+To get a copy of the files in a remote repository, we will _**clone**_ it. As the name implies, we will end up with an exact copy of the remote repository, with the following _data_:
+
+ - Directory structure
+ - source files (`*.cpp`, `*.h`, etc.)
+ - Eclipse project files (`.settings` folder, `.project` & `.cproject`, and `build.*`)
+
+We also get _metadata_ with all the history of changes that were ever made in or synchronized to the remote repository. This appears as a hidden directory `.git`.
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Project%20in%20explorer.png]]
+
 _Under construction_ But while we're waiting, it's step 3 from [Creating a repository](#creating-a-repository)
+
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Cloning%20project.png]]
+
 
 ## Learning about Git
 
