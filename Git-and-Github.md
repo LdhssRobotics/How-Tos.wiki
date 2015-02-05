@@ -77,6 +77,30 @@ We also get _metadata_ with all the history of changes that were ever made in or
 _Under construction_ But while we're waiting, it's step 3 from [Creating a repository](#creating-a-repository)
 
 
+ Clone the Github repository to your target machine. You have many options for how to do this, but in this guide we'll use the [Eclipse eGit extension](http://wiki.eclipse.org/EGit), which is included in Eclipse Luna.
+
+        File > Import... > Git > Projects from Git
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Eclipse%20Import.png]]
+
+  Click "Next" to proceed to "Select Repository Source". Select "Clone URI", then "Next" to open the "Source Git Repository" dialog.
+
+  You can find the Clone URI for the master repository in GitHub, on the right hand side, for example:
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Github%20Clone%20URI.png]]
+
+  Copy that value, and paste it into the "Location / URI" field in the Eclipse dialog. Enter the GitHub credentials that will be used by this development machine. Each of our laptops should use a unique psuedo-id. People working on their own machines should use their own GitHub credentials.
+  
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Import%20Projects%20from%20Git%20Dialog.png]]
+
+  Click "Next" to go to the "Branch selection" dialog (should select all) then "Next" again to get to the "Local Destination" dialog.
+
+  This is where you chose where the remote Git repository will be cloned on the local machine. You should select a folder that does not currently contain an Eclipse project. 
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Local%20Destination%20dialog.png]]
+
+  Our project repository contains an Eclipse project, so make sure you import it as such.
+
   [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Cloning%20project.png]]
 
 
