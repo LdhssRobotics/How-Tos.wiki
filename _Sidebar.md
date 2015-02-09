@@ -1,3 +1,4 @@
+![](https://avatars0.githubusercontent.com/u/9682667?v=3&s=100)<br>
 [Home](home)<br>
 [Git & Github](Git-and-Github)<br>
 &nbsp;&nbsp;[Organizations](Git-and-Github#github-organizations)<br>
