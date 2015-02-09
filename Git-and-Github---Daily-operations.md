@@ -21,5 +21,13 @@ As the name implies, _pull_ will look at the upstream repository for any committ
         Team > Rebase
 
  When this operation completes, our local will have rebased to an exact match for the upstream _head_ revision, with any local changes re-applied over top.
+
+## Commit local changes
+
+Under construction.
+
+## Push local changes upstream
+
+Under construction.
 ___
 <sup>1</sup>There are other ways to accomplish this step. For instance, we could _pull_ and _merge_, which would join the changes received from the upstream repository with the changes we've made locally. However, a _rebase_ operation will typically be much cleaner
