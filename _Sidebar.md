@@ -5,4 +5,6 @@
 &nbsp;&nbsp;[Creating a repository](Git-and-Github#creating-a-repository)<br>
 &nbsp;&nbsp;[Cloning a repository](Git-and-Github#cloning-a-repository)<br>
 &nbsp;&nbsp;[Get current code](Git-and-Github---Daily-operations#get-current-code)<br>
+&nbsp;&nbsp;[Commit local changes](Git-and-Github---Daily-operations#commit-local-changes)<br>
+&nbsp;&nbsp;[Push local changes upstream](Git-and-Github---Daily-operations#push-local-changes-upstream)<br>
 &nbsp;&nbsp;[Learn more](Git-and-Github#learning-about-git)<br>
