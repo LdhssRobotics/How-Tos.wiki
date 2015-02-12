@@ -61,7 +61,11 @@ Download the Windows installer [here](http://ftp.stack.nl/pub/users/dimitri/doxy
 
 To install Doxygen on our software dev laptops:
 
-- Use the Ubuntu Lauchpad to select and install the latest `doxygen` package. You will require `sudo` or `root` privileges.
+- Use the Synaptic Package Manager to select and install the latest `doxygen` package.
+
+  [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/pkg-manager.png]]
+
+ You will require `sudo` or `root` privileges.
 
 OR...
 
