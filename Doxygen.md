@@ -68,5 +68,5 @@ In a project, click the eclox icon, which is a blue `@`-sign on the toolbar.
 If your project already has a `Doxyfile` configured, select it. Otherwise, create one. In our projects, the documentation output should be stored in a `docs` or `html` folder at the top of the project.
 
 *****
-<sup>1</sup>From [Doxygen download page](http://www.stack.nl/~dimitri/doxygen/download.html).
+<sup>1</sup>From [Doxygen download page](http://www.stack.nl/~dimitri/doxygen/download.html).<br>
 <sup>2</sup>See [this StackOverflow answer](http://stackoverflow.com/a/4149978).<br>
