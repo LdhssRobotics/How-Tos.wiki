@@ -30,7 +30,7 @@ Here are a few of the most important examples:
   const uint_32 TheAnswer = 42;    ///< The answer to Life, the Universe, and Everything
   ```
 
-- **Classes** and **Functions** should be documented, along with their parameters. See the example in the [[#Tags]] section.
+- **Classes** and **Functions** should be documented, along with their parameters. See the example in the [Tags](#Tags) section.
 
 ## Tags
 
