@@ -4,6 +4,17 @@ The maintenance and reuse of software is most effective when the software is acc
 
 In response to this reality, numerous automatic documentation tools have been created, allowing developers to produce their system documentation directly from their code. This still requires discipline to constantly review code comments while updating code, and during peer reviews.
 
+We use **Doxygen** for our automatic documentation generation. Doxygen is broadly used in professional and open-source software organizations, and supports many languages including C++ and Java, which are used for FRC competitions.
+
+## Eclipse plug in: eclox
+
+### Installation 
+
+### Use
+
+
+## Windows installation 
+
 ## Installing Doxygen & eclox on Linux
 
 1. Download the linux binaries [here](http://ftp.stack.nl/pub/users/dimitri/doxygen-1.8.9.1.linux.bin.tar.gz).
