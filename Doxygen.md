@@ -6,9 +6,50 @@ In response to this reality, numerous automatic documentation tools have been cr
 
 We use **[Doxygen](http://www.doxygen.org)** for our automatic documentation generation. Doxygen is broadly used in professional and open-source software organizations, and supports many languages including C++ and Java, which are used for FRC competitions.
 
+Example: the documentation for our 2015 FRC entry is right here in GitHub! [Take a look](https://rawgit.com/LdhssRobotics/Drive-Code/master/html/index.html)!
+
+An excellent guide for coding style and Doxygen documentation has been provided for students in the Carnegie Mellon University Computer Science Department, [here](https://www.cs.cmu.edu/~410/doc/doxygen.html).
+
 ## Comments
 
+There are MANY ways to write comments that Doxygen will pick up for documentation. See the [manual](http://www.stack.nl/~dimitri/doxygen/manual). In general, we prefer the use of JavaDoc style comments.
+
+Here are a few of the most important examples:
+
+- **Comment blocks** are a C-style comment, starting with two asterisks (`*`). Note that if you start a line this way in Eclipse, it will auto-generate the end of the comment for you.
+
+  ```C++
+  /**
+   * Brief comment block.
+   */
+```
+
+- **Documentation after a member** is indicated with a left-pointer, `<` (aka left-angle-bracket). Normally, inline comments are assumed to belong to the FOLLOWING code, but this marker tells Doxygen to associate it with the PRECEDING code.
+
+  ```C++
+  const uint_32 TheAnswer = 42;    ///< The answer to Life, the Universe, and Everything
+  ```
+
+- **Classes** and **Functions** should be documented, along with their parameters. See the example in the [[#Tags]] section.
+
 ## Tags
+
+Within documentation comments, special commands, or `@tags`, are used to provide hints about the meaning of text. There are [lots of them](http://www.stack.nl/~dimitri/doxygen/manual/commands.html), but for our purposes a small set will be enough. For example, the `@param` tag indicates that the following text describes a function parameter, and `@return` flags text that describes a return value.
+
+```C++
+/**
+ * @brief Calculate the decimal value of a fraction.
+ *
+ * A brief description is used in lists and at the start of the documentation page.
+ * Further description following a blank line, like this one, is treated as a
+ * detailed description by Doxygen.
+ *
+ * @see testMe()
+ * @param n   the numerator
+ * @param d   the denominator
+ */
+double void calculateFraction(int n, int d);
+```
 
 ## Windows installation 
 
