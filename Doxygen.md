@@ -21,6 +21,6 @@ We use **Doxygen** for our automatic documentation generation. Doxygen is broadl
 
 2. Extract the contents of the tarball to a convenient location. (A new directory inside your Downloads folder is fine.)
 
-3. Download a `doxytag` file from [here](https://github.com/LdhssRobotics/How-Tos/blob/master/doxytag), and copy it into the `/bin` directory 
+3. Download a `doxytag` file from [here](https://github.com/downloads/LdhssRobotics/How-Tos/blob/master/doxytag), and copy it into the `/bin` directory 
 
 http://stackoverflow.com/a/4149978
