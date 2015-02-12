@@ -9,8 +9,8 @@
 &nbsp;&nbsp;[Push local changes upstream](Git-and-Github---Daily-operations#push-local-changes-upstream)<br>
 &nbsp;&nbsp;[Learn more](Git-and-Github#learning-about-git)<br>
 [Automatic documentation](Doxygen#automatic-documentation)<br>
-&nbsp;&nbsp;[Comments](Doxygen#Comments)<br>
-&nbsp;&nbsp;[Tags](Doxygen#Tags)<br>
+&nbsp;&nbsp;[Comments](Doxygen#comments)<br>
+&nbsp;&nbsp;[Tags](Doxygen#tags)<br>
 &nbsp;&nbsp;[Windows installation](Doxygen#windows-installation)<br>
 &nbsp;&nbsp;[Ubuntu Linux installation](Doxygen#ubuntu-linux-installation)<br>
 &nbsp;&nbsp;[Eclox plugin](Doxygen#eclipse-plug-in-eclox)<br>
