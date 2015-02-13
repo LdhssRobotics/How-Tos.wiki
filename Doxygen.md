@@ -97,7 +97,7 @@ From within Eclipse, get the plugin from the update site, `http://download.gna.o
 
 2. After clicking to go to the next dialog, check the checkbox beside the eclox plugin, then `Next...`.
 
-3. Review the selection, accept the license, then `Done.`
+3. Review the selection, accept the license, then hit `Finish`. You will receive a warning about unsigned content - acknowledge and carry on.
 
 ### Use
 
