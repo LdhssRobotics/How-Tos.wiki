@@ -89,7 +89,7 @@ The [eclox](http://home.gna.org/eclox/) Eclipse plugin provides direct control o
 
 ### Installation 
 
-From within Eclipse, get the plugin from the update site, http://download.gna.org/eclox/update. This is the simplest way to install the plugin<sup>2</sup>:
+From within Eclipse, get the plugin from the update site, `http://download.gna.org/eclox/update`. This is the simplest way to install the plugin<sup>2</sup>:
 
 1. Go to `Help > Install new software...`, then click `Add...` to add the eclox repository.
 
