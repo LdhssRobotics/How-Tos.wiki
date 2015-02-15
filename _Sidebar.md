@@ -1,5 +1,8 @@
 ![](https://avatars0.githubusercontent.com/u/9682667?v=3&s=100)<br>
 [Home](home)<br>
+[C++ Programming](CPP-Programming)<br>
+&nbsp;&nbsp;[C++ conventions](CPP-Programming#c-conventions-for-objects-methods-and-variables)<br>
+&nbsp;&nbsp;[Code formatting](CPP-Programming#code-formatting)<br>
 [Git & Github](Git-and-Github)<br>
 &nbsp;&nbsp;[Organizations](Git-and-Github#github-organizations)<br>
 &nbsp;&nbsp;[Creating a repository](Git-and-Github#creating-a-repository)<br>
