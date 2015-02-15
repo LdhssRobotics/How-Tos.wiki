@@ -46,3 +46,6 @@ Make sure that K&R formatting is selected under `Window > Preferences`.
 
 [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Preferences-Formatter.png]]
 
+### Use formatter
+
+To get the automatic formatter to clean up a section of code, just select the lines you want tidied, then go to `Source > Format`. Alternatively, you can use the keyboard shortcut <kbd>CTRL</kbd>-<kbd>Shift</kbd>-<kbd>F</kbd>.
