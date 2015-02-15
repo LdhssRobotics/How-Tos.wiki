@@ -39,3 +39,10 @@ double Point::distance(const Point& other) const {
     return sqrt(dx * dx + dy * dy);
 }
 ```
+
+### Preference setting
+
+Make sure that K&R formatting is selected under `Window > Preferences`.
+
+[[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Preferences-Formatter.png]]
+
