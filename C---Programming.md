@@ -9,4 +9,33 @@ For consistency with FRC library software, we utilize the same [C++ conventions]
 | **Method name**     | Initial capital CamelCase.                    | `StartCompetition`,<br>`DoWork` |
 | **Member variable** | `m_` followed by member variable name,<br>initial lower CamelCase. | `m_deleteSpeedControllers` |
 | **Local variable**  | Initial lower CamelCase                       | `targetAngle`              |
+| **Constant**  | `k` followed by constant name,<br>initial capital CamelCase.  | `kMaxServoAngle` |
 | **Macro**           | All caps, spaced with `_`.                    | `DISALLOW_COPY_AND_ASSIGN` |
+
+## Code formatting
+
+All code shall be written in [Kernaghan & Ritchie style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), utilizing the built-in default formatter in Eclipse.
+
+```C++
+/*
+ * A sample source file for the code formatter preview
+ */
+#include <math.h>
+
+class Point {
+public:
+    Point(double x, double y) :
+            x(x), y(y) {
+    }
+    double distance(const Point& other) const;
+
+    double x;
+    double y;
+};
+
+double Point::distance(const Point& other) const {
+    double dx = x - other.x;
+    double dy = y - other.y;
+    return sqrt(dx * dx + dy * dy);
+}
+```
