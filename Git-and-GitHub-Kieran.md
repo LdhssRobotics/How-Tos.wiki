@@ -12,10 +12,10 @@ Git can be used on any computer locally, but is most useful when connected to a 
 
 ## Getting Started
 ### Accounts 
-To use GitHub you need an account. You can ether make your own or you can use one of the accounts we have pre-made for the robotics team. 
+To use GitHub you need an account. You can ether make your own or you can use one of the accounts we have pre-made for the robotics team. Once you have an account, you can be added to our [LDHSS Robotics](https://github.com/LdhssRobotics/) organization. 
 
-### Making an account 
-
+### Making an account
+There is a button that sais 
 
         
 ## Sources    
