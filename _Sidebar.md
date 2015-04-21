@@ -4,6 +4,7 @@
 &nbsp;&nbsp;[C++ conventions](CPP-Programming#c-conventions-for-objects-methods-and-variables)<br>
 &nbsp;&nbsp;[Code formatting](CPP-Programming#code-formatting)<br>
 [Git & GitHub (New!)](Git-and-GitHub-Kieran)<br> 
+&nbsp;&nbsp;[Getting Started](Git-and-GitHub-Kieran#getting-started)<br>
 [Git & Github](Git-and-Github)<br>
 &nbsp;&nbsp;[Organizations](Git-and-Github#github-organizations)<br>
 &nbsp;&nbsp;[Creating a repository](Git-and-Github#creating-a-repository)<br>
