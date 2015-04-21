@@ -1,0 +1,24 @@
+## What is Git and GitHub?   
+**Git** is a Source Control Manager (SCM) which was originally written in 2005 by the Linux development community (and in particular Linus Torvalds, creator of Linux), for their own use.<sup>[ref](http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git)</sup> Since then, it's become extremely popular for programing projects, from small to large.     
+        
+"Why would we use Git?" you say, "Why not just save our code on our hard-drives?" Well, that would work fine if we just used one computer, however, as a robotics team, we use MANY different computers. Git allows us to transport our code from computer to computer, and sync up any changes we make with the rest of the team.     
+      
+Git also takes care of versioning for us. 
+> Versioning is the creation and management of multiple releases of a product, all of which have the same general function but are improved, upgraded or customized... Version control is the practice of ensuring collaborative data sharing and editing among users of systems that employ different versions of a product. <sup>[ref](http://searchsoftwarequality.techtarget.com/definition/versioning)</sup>     
+    
+Essentially, versioning allows us to track changes to our program. This is useful because you can use Git to check if you are a version behind and need to update. It can also be used to undo any changes or mistakes that are made, such as code that breaks the program, or someone accidently deleting everything.     
+      
+Git can be used on any computer locally, but is most useful when connected to a remote server so code can be shared across multiple devices. This is where **GitHub** comes in. GitHub gives us remote server space to host our Git repositories on. By hosting a repository on GitHub, we can pull (retrieve), and push (submit), code to, and from the cloud, on any computer. It also provides additional capabilities integrated with repositories, such as simple Wikis (like this one), and issue management (bug & change request tracking). Also, through **FIRST**, our robotics team receives a commercial-level service for free, and free is awesome.   
+
+## Getting Started
+### Accounts 
+To use GitHub you need an account. You can ether make your own or you can use one of the accounts we have pre-made for the robotics team. 
+
+### Making an account 
+
+
+        
+## Sources    
+* History of git - http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git    
+* Definition of Versioning - http://searchsoftwarequality.techtarget.com/definition/versioning    
+* 
