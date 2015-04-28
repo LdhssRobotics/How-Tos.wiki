@@ -1,6 +1,6 @@
 ## **Choosing Your IDE**
 
--Haowei Zheng (Hiceratops)
+By: Haowei Zheng (Hiceratops)
 
 When programming for FRC Robotics, there are two C++ IDE's to choose from, depending on the Control System.
 Choose your IDE below
