@@ -3,7 +3,8 @@ Choose your IDE below
 
 Any robot using a cRIO (2014 down) can be interfaced with using the WindRiver IDE.
 
-http://cdn.instructables.com/FTZ/KJX3/H5ED7SOS/FTZKJX3H5ED7SOS.LARGE.jpg
+![](http://cdn.instructables.com/FTZ/KJX3/H5ED7SOS/FTZKJX3H5ED7SOS.LARGE.jpg)
+
 Installing WindRiver
 
 Current robots (2015 up) will use a roboRIO control system, which can be interfaced with using Eclipse IDE.
