@@ -8,6 +8,7 @@ Any robot using a cRIO (2014 down) can be interfaced with using the WindRiver ID
 [Installing WindRiver](https://github.com/LdhssRobotics/How-Tos/wiki/Installing-WindRiver)
 
 Current robots (2015 up) will use a roboRIO control system, which can be interfaced with using Eclipse IDE.
+
 ![](http://2.bp.blogspot.com/-BwRhAXwTkL4/UgOyKGkzErI/AAAAAAAACts/1QJLAA3G-hA/s1600/roboRIO+image.png)
 Additional beginner information can be found here: http://www.usfirst.org/roboticsprograms/frc
 To access code resources, go to the website and look for the sidebar on the left. Go to:
