@@ -11,6 +11,8 @@ Current robots (2015 up) will use a roboRIO control system, which can be interfa
 
 ![](http://2.bp.blogspot.com/-BwRhAXwTkL4/UgOyKGkzErI/AAAAAAAACts/1QJLAA3G-hA/s1600/roboRIO+image.png)
 
+Installing Eclipse
+
 Additional beginner information can be found here:
 
 Navigating the Tutorials
