@@ -7,9 +7,9 @@ Install disk 2
 Download + install FRC Update 2014
 Getting a License
 
-The activation license that was given in previous years has expired; however, a sponsor has provided us with an activation key which can be copied from the Classmate, which looks like this:
 
-![](http://cdn.firstchoicebyandymark.com/content/images/thumbs/0000177_e12-classmate-fc15-006_300.jpeg)
+The activation license that was given in previous years has expired; however, a sponsor has provided us with an activation key. This can be copied and added to any computer using WindRiver, allowing any computer to use WindRiver IDE to control the cRIO.
+
 
 
 
