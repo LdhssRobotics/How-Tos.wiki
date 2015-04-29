@@ -31,15 +31,22 @@ After following these instructions and completing the installation, one will fin
 
 ![](http://i.imgur.com/LeQwIMG.png)
 
-##After this, 
-Download + install FRC Update 2014
+##After this, click on "License". This will take you to the WindRiver License which will allow you to use this IDE.
 
-The activation license that was given in previous years has expired; however, a sponsor has provided us with an activation key. This can be copied and added to any computer using WindRiver, allowing any computer to use WindRiver IDE to control the cRIO.
+![](http://i.imgur.com/d6iE1AJ.png)
 
+##The license, shown below, is "zwrsLicense.lic", which can be copied into any computer with WindRiver installed.
 
+![](http://i.imgur.com/NhiHvYC.png)
 
+In order to use this license, simply copy and paste this file onto any USB flash drive, and transfer it to the computer you would like validated. Copy and paste this file into the same folder on your computer as the one you found it on, and delete the other invalid license.
 
-http://first.wpi.edu/FRC/c/WorkbenchUpdate20140101rev3876.zip
+**My Computer->C: Drive-> WindRiver-> License-> paste**
 
-Is the FRC C++ update. 
-Get the License from the computer (should be valid forever?)
+This will validate your copy of WindRiver, and allow you to use it to program older robots.
+
+Finally, it is necessary to download and install the FRC 2014 WindRiver Update, which gives the WindRiver IDE many different functions, including the ability to deploy code to the robot. It also include many different sample programs, which can be deployed to the robot in order to test out its features. The Update pack can be installed here: [FRC WindRiver Update](http://first.wpi.edu/FRC/c/WorkbenchUpdate20140101rev3876.zip)
+
+Simply download the file, extract the contents and run the .exe. This update is very dated, as WindRiver is no longer supported, but it works for all cRIO robots. If a passcode is required, 3Zones2Goals1Alliance! (including the exclamation mark!) is the unlock code required.
+
+Basic Programming
