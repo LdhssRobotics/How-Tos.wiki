@@ -1,3 +1,5 @@
+![](http://i.imgur.com/S5Agtli.png)
+_By: Haowei Zheng (Hiceratops)_
 ##Loading Sample Code
 
 ##The Four modes
