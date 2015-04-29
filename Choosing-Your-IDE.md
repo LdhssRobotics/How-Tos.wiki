@@ -4,7 +4,9 @@ By: Haowei Zheng (Hiceratops)
 
 When programming for FRC Robotics, there are two C++ IDEs to choose from, depending on the Control System used by the robot.
 
-_Choose your IDE below_
+##**Choose Your IDE Below**
+
+
 
 Any robot using a cRIO (2014 down) can be interfaced with using the WindRiver IDE.
 
