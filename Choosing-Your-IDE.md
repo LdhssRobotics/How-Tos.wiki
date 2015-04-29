@@ -22,9 +22,11 @@ WindRiver used to be the IDE officially sponsored by FIRST for programming in C+
 
 ![](http://upload.wikimedia.org/wikipedia/en/thumb/5/55/Eclipse-logo-2014.svg/1280px-Eclipse-logo-2014.svg.png)
 
-Current robots (2015 up) will use a roboRIO control system, which can be interfaced with using Eclipse IDE. The Eclipse IDE is significantly more user friendly, and allows users more options when it comes to deploying code. Starting 2015, all robots can be interfaced with using Eclipse. All computers should have a copy of Eclipse installed, though it is necessary to update this IDE every season.
+Current robots (2015 up) will use a roboRIO control system (below), which can be interfaced with using Eclipse IDE.
 
 ![](http://2.bp.blogspot.com/-BwRhAXwTkL4/UgOyKGkzErI/AAAAAAAACts/1QJLAA3G-hA/s1600/roboRIO+image.png)
+
+The Eclipse IDE is significantly more user friendly, and allows users more options when it comes to deploying code. Starting 2015, all robots can be interfaced with using Eclipse. All computers should have a copy of Eclipse installed, though it is necessary to update this IDE every season.
 
 Installing Eclipse
 
