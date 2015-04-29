@@ -5,6 +5,7 @@
 &nbsp;&nbsp;[Code formatting](CPP-Programming#code-formatting)<br>
 [Choosing Your IDE](Choosing-Your-IDE)<br>
 &nbsp;&nbsp;[WindRiver](WindRiver)<br>
+&nbsp;&nbsp;[Basic Programming](Basic-Programming)<br>
 [Git & GitHub (New!)](Git-and-GitHub-Kieran)<br> 
 &nbsp;&nbsp;[Getting Started](Git-and-GitHub-Kieran#getting-started)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Accounts](Git-and-GitHub-Kieran#accounts)<br>
