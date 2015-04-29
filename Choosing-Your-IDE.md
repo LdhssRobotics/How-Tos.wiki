@@ -32,8 +32,10 @@ The Eclipse IDE is significantly more user friendly, and allows users more optio
 
 Eclipse
 
-Additional beginner information can be found here:
+Additional beginner information can be found here: http://www.usfirst.org/roboticsprograms/frc
 
-Navigating the Tutorials
+The sidebar on the left includes many resources.
+
+**Technical Resources-> Programming** should get you all the relevant information, written by the experts at FIRST.
 
 TL;DR If you are using roboRIO, click "Eclipse". If you are using a cRIO, click "WindRiver". 
