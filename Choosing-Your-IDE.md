@@ -1,6 +1,7 @@
 ## **Choosing Your IDE**
-
+![](http://i.imgur.com/S5Agtli.png)
 _By: Haowei Zheng (Hiceratops)_
+
 
 When programming, it is important to choose the right IDE. An IDE, short for Integrated Development Environment, is used for computer programmers to write, compile and run code. Many IDEs also perform other functions, distinguishing them from standard code compilers. For FRC, the two IDEs available, WindRiver and Eclipse, are used to deploy code to the robot control system, allowing the programmer to interface with the robot.
 
@@ -33,4 +34,3 @@ Eclipse
 Additional beginner information can be found here:
 
 Navigating the Tutorials
-
