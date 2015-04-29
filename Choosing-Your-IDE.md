@@ -16,7 +16,7 @@ Any robot using a cRIO (below) can be interfaced with using the WindRiver IDE. A
 
 WindRiver used to be the IDE officially sponsored by FIRST for programming in C++. Any C++ team with a cRIO will have experience using WindRiver, and it is still used to interface with older robots. It is not as user friendly as Eclipse, but in order to control any of the older robots it is necessary to use this IDE. Since the RoboRavens started in the 2012-2013 season, we have some computers with WindRiver installed. It is not necessary to continue updating WindRiver, as FRC support for WindRiver has stopped.
 
-[WindRiver](https://github.com/LdhssRobotics/How-Tos/wiki/Installing-WindRiver)
+[WindRiver](https://github.com/LdhssRobotics/How-Tos/wiki/WindRiver)
 
 **Eclipse IDE**
 
