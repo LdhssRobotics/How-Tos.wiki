@@ -2,9 +2,11 @@
 
 By: Haowei Zheng (Hiceratops)
 
-When programming for FRC Robotics, there are two C++ IDEs to choose from, depending on the Control System used by the robot.
+When programming for FRC Robotics, there are two C++ IDEs to choose from, depending on the control system used by the robot. An IDE is used to write and compile used to control the robot. It is also used to deploy code over to the robot's control system.
 
-##**Choose Your IDE Below**
+While both WindRiver IDE and Eclipse IDE perform the same functions, they are not compatible with all robot control systems, so it is necessary to choose the right one for the job.
+
+**Choose Your IDE Below**
 
 
 
