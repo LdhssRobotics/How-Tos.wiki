@@ -22,9 +22,10 @@ At the top right hand side of the GItHub homepage, there is a button that says s
 You can get added to the Raven's Robotics organization by anyone who is a current 'owner' of the organization. Once you have been sent an invitation, you need to go to our organization's homepage to accept it, I'll link to it [<u>HERE</u>](https://github.com/LdhssRobotics). If you can't find an owner to add you, you can use one of our pre-made ravens accounts to add yourself.
 
 ### Using the pre-made raven accounts
-For the 2015 season we created a handful of accounts for use with ravens robotics. The accounts are called swteam 1-6, (sw - SoftWare). These accounts are for the software team to use if they do not have their own accounts, or if they are using one of our teams laptops and don't want to leave their account logged on. To get the login information talk to Morrison, one of the mentors or E-Mail one of the former team members.     
+For the 2015 season we created a handful of accounts for use with ravens robotics. The accounts are called swteam 1-6, (sw - SoftWare). These accounts are for the software team to use if they do not have their own accounts, or if they are using one of our teams laptops and don't want to leave their account logged on. To get the login information talk to Morrison, one of the mentors or E-Mail one of the former team members. ![](https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/swteam-list.jpg)
       
 ### Creating a repository 
+
         
 ## Sources    
 * History of git - http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git    
