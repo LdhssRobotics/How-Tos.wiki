@@ -1,3 +1,4 @@
+###**_By: Kieran Bingham_**
 ## What is Git and GitHub?   
 **Git** is a Source Control Manager (SCM) which was originally written in 2005 by the Linux development community (and in particular Linus Torvalds, creator of Linux), for their own use.<sup>[ref](http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git)</sup> Since then, it's become extremely popular for programing projects, from small to large.     
         
@@ -18,8 +19,12 @@ To use GitHub you need an account. You can either make your own or you can use o
 At the top right hand side of the GItHub homepage, there is a button that says sign up. Once you are there you fill out the information that they ask for. Make sure that you use a professional username, remember, you might want to one day show this to potential employers. 
 
 ### Getting added to Raven's Robotics    
-You can get added to the Raven's Robotics organization by anyone who is a current 'owner' of the organization. Once you have been sent an invitation, you need to go to our organization's homepage to accept it, I'll link to it [<u>HERE</u>](https://github.com/LdhssRobotics). 
+You can get added to the Raven's Robotics organization by anyone who is a current 'owner' of the organization. Once you have been sent an invitation, you need to go to our organization's homepage to accept it, I'll link to it [<u>HERE</u>](https://github.com/LdhssRobotics). If you can't find an owner to add you, you can use one of our pre-made ravens accounts to add yourself.
 
+### Using the pre-made raven accounts
+For the 2015 season we created a handful of accounts for use with ravens robotics. The accounts are called swteam 1-6, (sw - SoftWare). These accounts are for the software team to use if they do not have their own accounts, or if they are using one of our teams laptops and don't want to leave their account logged on. To get the login information talk to Morrison, one of the mentors or E-Mail one of the former team members.     
+      
+### Creating a repository 
         
 ## Sources    
 * History of git - http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git    
