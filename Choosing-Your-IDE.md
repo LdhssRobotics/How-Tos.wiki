@@ -3,12 +3,12 @@
 _By: Haowei Zheng (Hiceratops)_
 
 
-
+##About
 When programming, it is important to choose the right IDE. An IDE, short for Integrated Development Environment, is used for computer programmers to write, compile and run code. Many IDEs also perform other functions, distinguishing them from standard code compilers. For FRC, the two IDEs available, WindRiver and Eclipse, are used to deploy code to the robot control system, allowing the programmer to interface with the robot.
 
 While both WindRiver IDE and Eclipse IDE perform the same functions, they have a few differences which can drastically change their function. It is necessary to choose the right IDE for your control system. 
 
-**WindRiver IDE**
+##WindRiver IDE
 
 ![](http://innovex.co.il/_uploads/imagesgallery/wind_river_logo.png)
 
@@ -20,7 +20,7 @@ WindRiver used to be the IDE officially sponsored by FIRST for programming in C+
 
 [WindRiver](https://github.com/LdhssRobotics/How-Tos/wiki/WindRiver)
 
-**Eclipse IDE**
+##Eclipse IDE
 
 ![](http://upload.wikimedia.org/wikipedia/en/thumb/5/55/Eclipse-logo-2014.svg/1280px-Eclipse-logo-2014.svg.png)
 
