@@ -12,10 +12,13 @@ Git can be used on any computer locally, but is most useful when connected to a 
 
 ## Getting Started
 ### Accounts 
-To use GitHub you need an account. You can ether make your own or you can use one of the accounts we have pre-made for the robotics team. Once you have an account, you can be added to our [LDHSS Robotics](https://github.com/LdhssRobotics/) organization. 
+To use GitHub you need an account. You can either make your own or you can use one of the accounts we have pre-made for the robotics team. Once you have an account, you can be added to our [LDHSS Robotics](https://github.com/LdhssRobotics/) organization. 
 
 ### Making an account
-There is a button that sais 
+At the top right hand side of the GItHub homepage, there is a button that says sign up. Once you are there you fill out the information that they ask for. Make sure that you use a professional username, remember, you might want to one day show this to potential employers. 
+
+### Getting added to Raven's Robotics    
+You can get added to the Raven's Robotics organization by anyone who is a current 'owner' of the organization. Once you have been sent an invitation, you need to go to our organization's homepage to accept it, I'll link to it [<u>HERE</u>](https://github.com/LdhssRobotics). 
 
         
 ## Sources    
