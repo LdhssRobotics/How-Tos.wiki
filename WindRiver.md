@@ -45,7 +45,7 @@ In order to use this license, simply copy and paste this file onto any USB flash
 
 This will validate your copy of WindRiver, and allow you to use it to program older robots.
 
-Finally, it is necessary to download and install the FRC 2014 WindRiver Update, which gives the WindRiver IDE many different functions, including the ability to deploy code to the robot. It also include many different sample programs, which can be deployed to the robot in order to test out its features. The Update pack can be installed here: [FRC WindRiver Update](http://first.wpi.edu/FRC/c/WorkbenchUpdate20140101rev3876.zip)
+Finally, it is necessary to download and install the FRC 2014 WindRiver Update, which gives the WindRiver IDE many different functions, including the ability to deploy code to the robot. It also include many different sample programs, which can be deployed to the robot in order to test out its features. The Update pack can be downloaded here: [FRC WindRiver Update](http://first.wpi.edu/FRC/c/WorkbenchUpdate20140101rev3876.zip)
 
 Simply download the file, extract the contents and run the .exe. This update is very dated, as WindRiver is no longer supported, but it works for all cRIO robots. If a passcode is required, 3Zones2Goals1Alliance! (including the exclamation mark!) is the unlock code required.
 
