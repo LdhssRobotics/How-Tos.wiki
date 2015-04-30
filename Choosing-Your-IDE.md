@@ -32,7 +32,7 @@ The Eclipse IDE is significantly more user friendly, and allows users more optio
 
 Eclipse
 
-Additional beginner information can be found here: http://www.usfirst.org/roboticsprograms/frc
+Additional beginner information can be found [here](http://www.usfirst.org/roboticsprograms/frc)
 
 The sidebar on the left includes many resources.
 
