@@ -5,6 +5,7 @@
 &nbsp;&nbsp;[Code formatting](CPP-Programming#code-formatting)<br>
 <b>[Choosing Your IDE](Choosing-Your-IDE)</b><br>
 &nbsp;&nbsp;[WindRiver](WindRiver)<br>
+&nbsp;&nbsp;[Eclipse](Eclipse)<br>
 &nbsp;&nbsp;[Basic Programming](Basic-Programming)<br>
 <b>[UltraSonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor)</b><br>
 <b>[Git & GitHub](Git-and-GitHub-Kieran)</b><br> 
