@@ -9,7 +9,7 @@ Starting 2015, Eclipse has become the main IDE for C++ programming. It is better
 
 ##Installation
 
-Eclipse should be installed on all the programming computers, located in the cupboard next to the printer. However, some computers might not have Eclipse installed.
+Eclipse should be installed on all the programming computers. These are located in the cupboard next to the printer. However, some computers might not have Eclipse installed, or you may wish to install Eclipse on your personal computer.
 
 In order to install Eclipse, go here:
 
