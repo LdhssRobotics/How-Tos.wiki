@@ -17,7 +17,8 @@ http://www.usfirst.org/roboticsprograms/frc
 
 Go to Technical Resources-> Programming-> Installing Eclipse
 
-Inside, you will find all the instructions for installing Eclipse.
+Inside, you will find all the instructions for installing Eclipse. The page should look like this:
+![](http://i.imgur.com/tJSsNqc.png)
 
 ##FRC Update
 
