@@ -3,6 +3,8 @@ _By: Haowei Zheng (Hiceratops)_
 
 ##Why SmartDashboard?
 
+![](http://s3.amazonaws.com/screensteps_live/images/Wpilib/90078/1/rendered/1F5FECD6-3295-4391-9116-04AB4EA2CB73.png?AWSAccessKeyId=AKIAJRW37ULKKSXWY73Q&Expires=1430594969&Signature=gTdWxBT8H%2BeDgk0dbyHOHlYP7YI%3D)
+
 The SmartDashboard is a Java application made by FRC which can be used to send and receive data from the roboRIO while the robot is running, allowing users to dynamically view data from the robot. It includes many features, including a camera viewer and variable outputs. This makes for easier debugging and helps the driver better control the robot.
 
 For example, if I wanted to test the usefulness of the Ultrasonic device of a robot, I would output the distance value that the Ultrasonic returns to the SmartDashboard, which would update in realtime and allow me to view the distance the robot is from the thing in front of the Ultrasonic.
@@ -19,18 +21,50 @@ Put_____ puts a widget on the SmartDashboard, which is labeled whatever value is
 
 For example, code which outputs the distance from the robot, in the example above, would be written like this:
 
-After sending the code to the robot, the SmartDashboard will look like this:
+http://i.imgur.com/jqWAvbB.png
+
+This would output the range in inches, and update once every 0.05 seconds.
 
 ##Opening SmartDashboard
 
-Must be opened in the driver station
+SmartDashboard is an application, and can be opened by searching "SmartDashboard". It can only be used on computers which are running the Driver Station, so most of the time the dashboard used will be the one on the Classmate. This can be accessed by searching "SmartDashboard" on the search function. All widgets will appear automatically when the robot is enabled.
+
+The opened dashboard will look like this at first:
+
+![](http://i.imgur.com/MnuEJ4v.png)
+
+It looks a bit bland, so maybe we should switch up the layout.
 
 ##Editing Layout
 
-You can edit the layout of the SmartDashboard to make it visually appealing, as well as adding more features.
+You can edit the layout of the SmartDashboard to make it visually appealing. You can also add new features.
 
-Add Image, send to back.
+To make a background, go to **View->Add->Image** 
 
-Add Connection Indicator, red or green.
+![](http://i.imgur.com/8nMzWUb.png)
+
+Now right click the black image (Ensure **Editable** is checked!), and click **Properties**
+
+![](http://i.imgur.com/FF6Cd3G.png)
+
+Select **Image File** and **Maintain Aspect Ratio**. Now you can select image file you want as your background.
+
+![](http://i.imgur.com/LPZjNKL.png)
+
+Resize it until it fits
+
+![](http://i.imgur.com/juejREa.png)
+
+Now you have your own personalized background!
+
+You can also add a connection indicator, which will tell you if you are connected to the robot.
+
+**View->Add->Connection Indicator**
+
+It will look like this when you are not connected
+
+![](http://i.imgur.com/HKe7yGt.jpg)
+
+
 
 Add camera.
