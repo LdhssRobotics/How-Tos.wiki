@@ -48,12 +48,16 @@ There are four different functions in this file, each of which corresponds to a 
 **void Test()** is used for testing practice code
 **void Practice()** is another practice function
 
-
 ##Custom Classes
 
-##Using Simplerobot/ArcadeDrive as a base for your robot
+Instead of making the programmer control each individual action of the robot, FIRST has made it much easier to work with by giving all programmers the WPILIB library, which includes many custom classes and functions which control the robot for you. For example, if you wanted to make a motor spin you'd have to tell the roboRIO exactly where to send exactly how many volts of electricity, as well as when to stop.
+
+However, using WPILIB, I would simply declare an instance of the included Talon class, which is a type of motor controller, and tell the roboRIO that it is connected to Port 0. Before programming, it is necessary to check the port number of your motor controllers to ensure that the roboRIO is controlling the correct motors.
+
+![](http://i.imgur.com/NnUpZgD.png)
+
+In order to control it, I would simply use the function motor_name.Set(speed), in which motor_name is the name of the motor controller, Set is the function, and speed is the desired speed, between -1 and 1. In this case, I used speed 0.5, which means half speed forward. -1 is full speed backwards, and 1 is full speed forwards.
+
+![](http://i.imgur.com/J1ij0W7.png)
 
 ##Joystick
-
-##Victors, Talons and other Motor Controllers
-
