@@ -7,6 +7,9 @@ Sound is a natural phenomenon which allows us to recognize our surroundings with
 
 The sensor uses a 4 pin wire which connects to the roboRIO. As seen in the picture above, the sensor contains 4 pins each pin has a different function. VCC means 5 volts of power, TRIG sends out a pulse of sound, Echo receives the pulse, and GRND is the ground pin. All 4 of these pins gets connected to the digital input/output port (DIO) of the roboRIO.
 
-![](http://cdn3.volusion.com/vyfsn.knvgw/v/vspfiles/photos/am-3000-2.jpg?1420269442) 
+![](http://www.fightingpi.org/Resources/Controls/Alpha/2015_Pictures/roboRIO%20Top.png)
 
 The sensor takes up 2 DIO ports. Three of the pins from the sensor take up 1 port of the DIO while the last pin takes up another port of its own.
+
+## Programming
+
