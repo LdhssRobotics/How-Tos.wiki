@@ -9,16 +9,35 @@ Sound is a natural phenomenon which allows us to recognize our surroundings with
 
 The sensor uses a 4 pin wire which connects to the roboRIO. As seen in the picture above, the sensor contains 4 pins each pin has a different function. **VCC** means 5 volts of power, **TRIG** sends out a pulse of sound, **ECHO** receives the pulse, and **GRND** is the ground pin. All 4 of these pins gets connected to the digital input/output port (**DIO**) of the roboRIO.
 
-There are several types of sensors. We use either the 3 pin or the 4 pin. On the 3 pin, the **SIG** pin takes care of both the ECHO and the TRIG while 4 pin just seperates the Signal pin into TRIG and ECHO. 
+There are several types of sensors. We use either a 3 pin or a 4 pin. On the 3 pin, the **SIG** pin takes care of both the ECHO and the TRIG while 4 pin just separates the Signal pin into TRIG and ECHO. 
 
 ![](http://www.fightingpi.org/Resources/Controls/Alpha/2015_Pictures/roboRIO%20Top.png)
 
 The sensor must be plugged into the DIO ports. If using the 3 pin, connect the **GRND and VCC** wires into one port and the **SIG** into another. Remember the port which the signal wire is linked too.
 
-If using the 4 pin, the **GRND and VCC** wires both connect into one port, the **TRIG** and **ECHO** pins must both be on their own seperate ports. So 3 ports should be taken up in the DIO section of the roboRIO.
+If using the 4 pin, the **GRND and VCC** wires both connect into one port, the **TRIG** and **ECHO** pins must both be on their own seperate ports. So 3 ports should be taken up in the DIO section of the roboRIO. **Remember** the port number which the TRIG and ECHO wires are connected too.
 
 # Programming
-For basic programming go to [https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming](https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming)
+For basic c++ programming go to [https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming](https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming)
 
-##Declare the ultrasonic class and give it a name. Once that is done, declare which ports the sensor is connected to on the roboRIO
-![](http://imgur.com/0f6tkMB.png)
+##Declare the ultrasonic class and give it a name. Once that is done, declare which ports the sensor and the      joystick is connected to on the roboRIO.
+    class Robot: public SampleRobot
+    {
+	    Ultrasonic mySonic; // declare instance of ultrasonic class
+	    Joystick stick; // only joystick
+
+    public:
+	    Robot() :
+    			    mySonic(2,3), //Port numbers depend on which port on roboRIO
+			    stick(0)
+	    {
+	    }
+![](http://imgur.com/ZllzAQJ.png)
+
+##Next it is a good idea to print the values you obtain onto the **smartdashboard**. In the **void OperatorControl** type
+    if(stick.GetX()){
+        SmartDashBoard::PutNumber("Distance", mySonic.GetRangeInches());
+    }
+![](http://imgur.com/CwvZHpS.png)
+
+This will print the distance of the sensor to the target onto the smartdashboard every time you move the joystick. Try moving the sensor away from the target and make sure that you are getting different readings each time you move the joystick.
