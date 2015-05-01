@@ -36,13 +36,18 @@ For basic testing, sample code classes are given out for beginning programmers t
 
 ![](http://i.imgur.com/8bG9H1i.png)
 
-##The Four modes
+##The Four Functions
 
 There are four different functions in this file, each of which corresponds to a different Driver Station mode. When the robot is being used, there will be four modes to choose from. It is up to the programmers to put the appropriate code in the appropriate functions.
 
-void OperatorControl() is a function, which is activated when Teleoperated mode is enabled by the driver.
+**void OperatorControl()** is a function, which is activated when **Teleoperated** mode is enabled by the driver. It is used for the driving portion of the competition.
 
 ![](http://i.imgur.com/VPs856A.png)
+
+**void Autonomous()** is another function, activated when Autonomous is enabled by the driver. It is used at the beginning of the competition.
+**void Test()** is used for testing practice code
+**void Practice()** is another practice function
+
 
 ##Custom Classes
 
