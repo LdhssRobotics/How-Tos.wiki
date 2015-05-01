@@ -40,4 +40,4 @@ For basic c++ programming go to [https://github.com/LdhssRobotics/How-Tos/wiki/B
     }
 ![](http://imgur.com/CwvZHpS.png)
 
-This will print the distance of the sensor to the target onto the smartdashboard every time you move the joystick. Try moving the sensor away from the target and make sure that you are getting different readings each time you move the joystick.
+This will print the distance of the sensor to the target onto the smartdashboard every time you move the joystick. Try moving the sensor away from the target and make sure that you are getting different readings each time you move the joystick. The **if statement** isn't too important. Removing the if statement will constantly be printing values to the smartdashboard.
