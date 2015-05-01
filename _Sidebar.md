@@ -4,10 +4,10 @@
 &nbsp;&nbsp;[C++ conventions](CPP-Programming#c-conventions-for-objects-methods-and-variables)<br>
 &nbsp;&nbsp;[Code formatting](CPP-Programming#code-formatting)<br>
 <b>[Choosing Your IDE](Choosing-Your-IDE)</b><br>
-&nbsp;&nbsp;[WindRiver](WindRiver)<br>
-&nbsp;&nbsp;[Eclipse](Eclipse)<br>
-<b>[Basic Programming](Basic-Programming)<br>
-<b>[SmartDashboard](SmartDashboard)<br>
+&nbsp;&nbsp;[WindRiver](WindRiver)</b><br>
+&nbsp;&nbsp;[Eclipse](Eclipse)</b><br>
+<b>[Basic Programming](Basic-Programming)</b><br>
+<b>[SmartDashboard](SmartDashboard)</b><br>
 <b>[UltraSonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor)</b><br>
 <b>[Git & GitHub](Git-and-GitHub-Kieran)</b><br> 
 &nbsp;&nbsp;<u>[Getting Started](Git-and-GitHub-Kieran#getting-started)</u><br>
