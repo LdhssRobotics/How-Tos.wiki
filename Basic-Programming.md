@@ -14,7 +14,7 @@ For basic testing, sample code classes are given out for beginning programmers t
 
 ##Expand this and double click "Example Robot C++ Project"
 
-![]http://i.imgur.com/ZWG25El.png
+![](http://i.imgur.com/ZWG25El.png)
 
 ##From this list, you may choose any sample code to load. The best example code for beginners is "Arcade Drive", at the top of the list. Click finish once you have selected it
 
@@ -38,7 +38,11 @@ For basic testing, sample code classes are given out for beginning programmers t
 
 ##The Four modes
 
-There are four different functions in this file, each of which corresponds to 
+There are four different functions in this file, each of which corresponds to a different Driver Station mode. When the robot is being used, there will be four modes to choose from. It is up to the programmers to put the appropriate code in the appropriate functions.
+
+void OperatorControl() is a function, which is activated when Teleoperated mode is enabled by the driver.
+
+![](http://i.imgur.com/VPs856A.png)
 
 ##Custom Classes
 
