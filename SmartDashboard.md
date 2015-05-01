@@ -53,7 +53,7 @@ Select **Image File** and **Maintain Aspect Ratio**. Now you can select image fi
 
 Resize it until it fits
 
-![](http://i.imgur.com/juejREa.png)
+![](http://i.imgur.com/kx3OJHu.jpg)
 
 Now you have your own personalized background!
 
@@ -61,10 +61,14 @@ You can also add a connection indicator, which will tell you if you are connecte
 
 **View->Add->Connection Indicator**
 
-It will look like this when you are not connected
+It will look like this when you are not connected, and turn green if connected
 
-![](http://i.imgur.com/HKe7yGt.jpg)
+![](http://i.imgur.com/YOUW2ua.jpg)
 
+You can also add a camera, from **View->Add->USB Webcam Viewer**, which can take live feed off of a USB Camera. However, you must first adjust the IP settings in order to connect properly to the webcam.
 
+It will look like this, and provide the drivers with live feed. It is recommended that the camera is set up in front of the robot, to give drivers extra vision.
 
-Add camera.
+![](http://i.imgur.com/vhN1xYo.jpg)
+
+You can change backgrounds, add other images, and move everything around to make your own personalized SmartDashboard. It definitely looks cool, so do your best to try it out!
