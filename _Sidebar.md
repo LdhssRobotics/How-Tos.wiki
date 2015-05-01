@@ -7,6 +7,7 @@
 &nbsp;&nbsp;[WindRiver](WindRiver)<br>
 &nbsp;&nbsp;[Eclipse](Eclipse)<br>
 <b>[Basic Programming](Basic-Programming)<br>
+<b>[SmartDashboard](SmartDashboard)<br>
 <b>[UltraSonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor)</b><br>
 <b>[Git & GitHub](Git-and-GitHub-Kieran)</b><br> 
 &nbsp;&nbsp;<u>[Getting Started](Git-and-GitHub-Kieran#getting-started)</u><br>
