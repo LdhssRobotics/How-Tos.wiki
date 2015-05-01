@@ -63,14 +63,79 @@ You have many options for how to do this, but in this guide we'll use the [Eclip
 
   [[https://github.com/LdhssRobotics/How-Tos/blob/master/images/Cloning%20project.png]]
 
+
+***
+
+
 # Git operations
+## Commits 
+A commit is a saved version of your code. However, unlike normal saving, commits allow you to go back to previous committed versions if you need too. Each commit has its own ID, for example 'commit [d1091434a83db907295958dc8c23296466f92529](https://github.com/LdhssRobotics/Code-Resources/commit/d1091434a83db907295958dc8c23296466f92529)'. This commit is a small one I made to make part of one of my C++ classes more readable. If you click on the link i put on the the commit ID you can see exactly what I got rid of (in red), and what I replaced it with (in green). You can even see a [history](https://github.com/LdhssRobotics/Code-Resources/commits/master) of all the commits done to a repository to see the changes between commits, and who made the commits. Knowing who did the commit is important because you know who to talk to about the changes or any possible issues. 
+
 ## Getting updated code
 ### Git Fetch
+A `git fetch` will grab all the changes from a remote repository but won't apply them to your code. It is useful to get the most up to date information without changing anything locally.
 
 ### Git Pull
-Pulling is the operation we use to take a new version of our code and merge it with our existing code. Essentially it does a `git fetch` followed by a `git merge`. It _should_ automatically change the parts of your code that need to be changed so that you have the most updated version. Sadly it isn't always that simple, although it usually  is.  
+Pulling is the operation we use to take a new version of our code and merge it with our existing code. `Git pull` will look at the upstream repository for any committed changes since our last shared 'common ancestor', and pull those changes into our local repo. Essentially it does a `git fetch` followed by a `git merge` or `git rebase`. It _should_ automatically change the parts of your code that need to be changed so that you have the most updated version. Sadly it isn't always that simple, although it usually  is.  
 
-### Troubleshooting 
+To bring the downstream (local) repository up-to-date with code & metadata changes from the upstream (GitHub) repository, we will _pull_ and _rebase_ locally.     
+
+There are other ways to accomplish this step. For instance, we could _pull_ and _merge_, which would join the changes received from the upstream repository with the changes we've made locally. However, a _rebase_ operation will typically be much cleaner. 
+> While the work is still in progress and a feature branch needs to be brought up to date with the upstream target branch, use rebase – as opposed to pull or merge – not to pollute the history with spurious merges.        
+
+For more info see [this](https://www.atlassian.com/git/articles/git-team-workflows-merge-or-rebase/), [this](https://www.atlassian.com/git/tutorials/merging-vs-rebasing), or [this](http://stackoverflow.com/questions/804115/when-do-you-use-git-rebase-instead-of-git-merge).     
+
+For now we will look at pull and rebase.       
+
+As the name implies, _pull_ will look at the upstream repository for any committed changes since our last shared "common ancestor", and pull those changes into our local repo.
+
+1. Right-click on the project in the Project Explorer, and select:
+
+        Team > Pull
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/pull_eclipse.png">
+
+  You will then see a dialog pop up asking for your GitHub username and password. Just enter them to continue.
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/pull_credentals.png"> 
+
+  Eclipse / Git will contact the upstream server and get a list of available "fast-forward" tags. These will include both commits and explicitly added tags.
+
+2. Select the point in the upstream repository that we want to align with, then click go.
+
+  Depending on the number of changes, and speed of your connection, this could take from several seconds to minutes to complete.
+
+  When done, your local repository will include all the changes from the upstream repository, and all the content of your local repo. However, the local copy may not be a match for the upstream; for example, a file that had been moved from one directory to another upstream, will appear in both places locally. To complete our operation, and resolve these sorts of issues, we will _rebase_ our local repo.
+
+3. Again, right-click on the project in the Project Explorer, and this time select:
+
+        Team > Rebase
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/Rebase_eclipse.png"> 
+
+ Chose what you want the rebase to be based on, then click rebase.
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/Rebase_select.png"> 
+
+ When this operation completes, our local will have rebased to an exact match for the upstream _head_ revision, with any local changes re-applied over top.
+
+### Importing Code Troubleshooting 
+- If you encounter conflicts during a merge, look for a conflict resolve dialog in your IDE, it should be with the rest of the Git related stuff. Get more help with merge/pull conflicts [here](https://wiki.52north.org/bin/view/Documentation/ResolveMergeConflictsInGitEclipse).
+- Try to get different people working on different parts of the code so that there isn't any conflicts. 
+- Use branches instead of using the main branch, this allows everyone to have their own code, avoids conflicts, and helps you see what each branch changes (if they have a good name, describing what it changes). 
+
+##  Submitting new code 
+### Git Push
+`Git Push` is an operation that takes local changes and 'pushes' them up to the remote repository. It basically makes the remote repository do a pull of your local repository. The remote repository will look at your local repository for any committed changes since your last shared 'common ancestor', and pull those changes into the remote repo.    
+
+To do a `Git Push`, right click on the project in  the project explorer and go, 
+
+        Team > Remote > Push
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/Push_eclipse.png"> 
+
+It will then ask you which remote repo you want to push too, select the one you want then click finish, or click next if you want to push with specifications, such as deleting or pushing to branches.    
+<img height="400px" src="https://github.com/LdhssRobotics/How-Tos/blob/master/Wiki%20recorces/src/push_select.png">    
+
+Find more info about pushing to remotes in eclipse [here](https://wiki.eclipse.org/EGit/User_Guide/Remote#Push_Upstream).
+
+***
+
 
 ## Learn more about Git
 
@@ -78,6 +143,8 @@ Sometimes learning just the basics isn't enough. Here are a few resources that w
 
  - <b>[Got 15 minutes and want to learn Git? Try this interactive tutorial from Code School!](https://try.github.io)</b>
  - [Learn Version Control with Git](http://www.git-tower.com/learn/)
+ - [Merge and pull troubleshooting](https://wiki.52north.org/bin/view/Documentation/ResolveMergeConflictsInGitEclipse)
+ - [Git with Eclipse Guide](https://wiki.eclipse.org/EGit/User_Guide)
  - [Lots more!](https://www.google.ca/search?q=learn%20git&rct=j)
  - ***[THE BOOK](http://git-scm.com/)***  
  - You could also contact me for more info    
@@ -89,4 +156,5 @@ You can email me any questions at **<u>kieran@binghams.ca</u>**. Just make sure 
 * History of git - http://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git    
 * Definition of Versioning - http://searchsoftwarequality.techtarget.com/definition/versioning    
 * The 'Git Bible' - http://git-scm.com/doc
+* Merge v. Rebase - [link 1](https://www.atlassian.com/git/articles/git-team-workflows-merge-or-rebase/), [link 2](https://www.atlassian.com/git/tutorials/merging-vs-rebasing), [link 3](http://stackoverflow.com/questions/804115/when-do-you-use-git-rebase-instead-of-git-merge)
 * Some screenshots provided by David Bingham (2015-Mentor) 
