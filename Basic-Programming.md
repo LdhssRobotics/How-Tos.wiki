@@ -83,3 +83,5 @@ Implementation is shown below. The motor will move if the button is pressed.
 ![](http://i.imgur.com/o9Qb73J.png)
  
 ##List of Classes
+
+This isn't the end! There are so many more classes to use, including [Ultrasonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor) and many others. They can be found in the WPILIB class declaration, which can be found by highlighting WPILIB.h and hitting F3.
