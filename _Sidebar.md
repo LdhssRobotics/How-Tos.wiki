@@ -10,6 +10,7 @@
 <b>[SmartDashboard](SmartDashboard)</b><br>
 <b>[UltraSonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor)</b><br>
 <b>[Git & GitHub](Git-and-GitHub-Kieran)</b><br> 
+&nbsp;&nbsp;[What is Git and GitHub?](Git-and-GitHub#what-is-git-and-github)<br>
 &nbsp;&nbsp;<u>[Getting Started](Git-and-GitHub-Kieran#getting-started)</u><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accounts](Git-and-GitHub-Kieran#accounts)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Making an Account](Git-and-GitHub-Kieran#making-an-account)<br>
@@ -18,9 +19,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Repository](Git-and-GitHub-Kieran#creating-a-repository)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cloning a Repository](Git-and-GitHub-Kieran#cloning-a-repository)<br>
 &nbsp;&nbsp;<u>[Git Operations](Git-and-GitHub-Kieran#git-operations)</u><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Commits](Git-and-GitHub#commits)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Getting Updated Code](Git-and-GitHub-Kieran#getting-updated-code)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fetch](Git-and-GitHub-Kieran#git-fetch)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pull](Git-and-GitHub-Kieran#git-pull)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/LdhssRobotics/How-Tos/wiki/Git-and-GitHub#importing-code-troubleshooting)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Submitting New Code](Git-and-GitHub#submitting-new-code)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Push](Git-and-GitHub#git-push)<br>
+&nbsp;&nbsp;[Learn more about Git](Git-and-GitHub#learn-more-about-git)<br>
 <b>[Automatic documentation](Doxygen#automatic-documentation)</b><br>
 &nbsp;&nbsp;[Comments](Doxygen#comments)<br>
 &nbsp;&nbsp;[Tags](Doxygen#tags)<br>
