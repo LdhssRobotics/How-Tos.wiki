@@ -56,8 +56,30 @@ However, using WPILIB, I would simply declare an instance of the included Talon 
 
 ![](http://i.imgur.com/NnUpZgD.png)
 
-In order to control it, I would simply use the function motor_name.Set(speed), in which motor_name is the name of the motor controller, Set is the function, and speed is the desired speed, between -1 and 1. In this case, I used speed 0.5, which means half speed forward. -1 is full speed backwards, and 1 is full speed forwards.
+In order to control it, I would simply use the function motor_name.Set(speed), in which motor_name is the name of the motor controller, Set is the function, and speed is the desired speed, between -1 and 1. In this case, I used speed 0.5, which means half speed forward. -1 is full speed backwards, and 1 is full speed forwards. A speed of 0 would stop the motor.
 
 ![](http://i.imgur.com/J1ij0W7.png)
 
+This code would make the motor go full speed forwards, for as long as the Teleoperated mode is activated on the Driver Station. One problem with this code is that there is no way to change the motor speed without changing the code, loading it onto the robot, and waiting for the robot to process the code. This ties into the next section.
+
 ##Joystick
+
+Another very important custom class is the Joystick class, which is used to get input from the user and use it to control the robot. There are two main functions that the Joystick class can use, which are **GetRawAxis()** and **GetRawButton()**.
+
+GetRawAxis() is a function which returns the value of an axis. An axis is a horizontal or vertical line, such as those found on a joystick. For example, on the joystick of a video game controller, there would be two axes: X and Y. Moving the joystick would change the position of the stick in relation to the axis. Each axis is numbered, and in order to implement **GetRawAxis()** you would need to put the axis number in the parentheses. 
+
+![](http://i.imgur.com/cf69eOl.png)
+
+**GetRawAxis()** returns the position of the joystick, which ranges from -1 to 1. For example, if the joystick was pressed all the way left then **GetRawAxis(0) [0 is the number of the x axis]** would return -1, because it's all the way in one direction. All the way left would return 1, because it is all the way in the other direction. However, **GetRawAxis(1) [1 is the number of the Y axis]** would return 0, because the joystick has not moved up/down the Y-axis.
+
+This can be used to control the motor dynamically, as the motor could get faster/slower as you move the stick up and down the axis. In this example code, the motor would change speeds as you moved the stick up and down the Y-axis.
+
+![](http://i.imgur.com/QoqF9MN.png)
+
+Another function is **GetRawButton()**. Since a button can only be pressed or not pressed, the function GetRawButton() can only return two values: true or false, in which true is pressed and false is not pressed. Each button is numbered as well, so one must put the button number in parameters.
+
+Implementation is shown below. The motor will move if the button is pressed.
+
+![](http://i.imgur.com/o9Qb73J.png)
+ 
+##List of Classes
