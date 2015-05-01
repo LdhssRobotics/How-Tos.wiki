@@ -30,7 +30,7 @@ Current robots (2015 up) will use a roboRIO control system (below), which can be
 
 The Eclipse IDE is significantly more user friendly, and allows users more options when it comes to deploying code. Starting 2015, all robots can be interfaced with using Eclipse. All computers should have a copy of Eclipse installed, though it is necessary to update this IDE every season. All programmers should be using Eclipse to program the current year's robot, though WindRiver can be used for practice on older robots.
 
-Eclipse
+[Eclipse](https://github.com/LdhssRobotics/How-Tos/wiki/Eclipse)
 
 Additional beginner information can be found [here](http://www.usfirst.org/roboticsprograms/frc)
 
