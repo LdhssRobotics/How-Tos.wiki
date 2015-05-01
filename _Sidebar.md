@@ -9,20 +9,20 @@
 <b>[Basic Programming](Basic-Programming)</b><br>
 <b>[SmartDashboard](SmartDashboard)</b><br>
 <b>[UltraSonic Sensor](https://github.com/LdhssRobotics/How-Tos/wiki/Ultrasonic-Sensor)</b><br>
-<b>[Git & GitHub](Git-and-GitHub-Kieran)</b><br> 
+<b>[Git & GitHub](Git-and-GitHub)</b><br> 
 &nbsp;&nbsp;[What is Git and GitHub?](Git-and-GitHub#what-is-git-and-github)<br>
-&nbsp;&nbsp;<u>[Getting Started](Git-and-GitHub-Kieran#getting-started)</u><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accounts](Git-and-GitHub-Kieran#accounts)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Making an Account](Git-and-GitHub-Kieran#making-an-account)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Get added to Raven's Robotics](Git-and-GitHub-Kieran#getting-added-to-ravens-robotics)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pre-Made Ravens Accounts](Git-and-GitHub-Kieran#using-the-pre-made-raven-accounts)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Repository](Git-and-GitHub-Kieran#creating-a-repository)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cloning a Repository](Git-and-GitHub-Kieran#cloning-a-repository)<br>
-&nbsp;&nbsp;<u>[Git Operations](Git-and-GitHub-Kieran#git-operations)</u><br>
+&nbsp;&nbsp;<u>[Getting Started](Git-and-GitHub#getting-started)</u><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accounts](Git-and-GitHub#accounts)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Making an Account](Git-and-GitHub#making-an-account)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Get added to Raven's Robotics](Git-and-GitHub#getting-added-to-ravens-robotics)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pre-Made Ravens Accounts](Git-and-GitHub#using-the-pre-made-raven-accounts)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Repository](Git-and-GitHub#creating-a-repository)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cloning a Repository](Git-and-GitHub#cloning-a-repository)<br>
+&nbsp;&nbsp;<u>[Git Operations](Git-and-GitHub#git-operations)</u><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Commits](Git-and-GitHub#commits)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Getting Updated Code](Git-and-GitHub-Kieran#getting-updated-code)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fetch](Git-and-GitHub-Kieran#git-fetch)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pull](Git-and-GitHub-Kieran#git-pull)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Getting Updated Code](Git-and-GitHub#getting-updated-code)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fetch](Git-and-GitHub#git-fetch)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pull](Git-and-GitHub#git-pull)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Troubleshooting](https://github.com/LdhssRobotics/How-Tos/wiki/Git-and-GitHub#importing-code-troubleshooting)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Submitting New Code](Git-and-GitHub#submitting-new-code)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Push](Git-and-GitHub#git-push)<br>
