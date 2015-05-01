@@ -16,5 +16,5 @@ The sensor takes up 2 DIO ports. Three of the pins from the sensor take up 1 por
 # Programming
 For basic programming go to [https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming](https://github.com/LdhssRobotics/How-Tos/wiki/Basic-Programming)
 
-##Declare the ultrasonic class and give it a name
+##Declare the ultrasonic class and give it a name. Once that is done, declare which ports the sensor is connected to on the roboRIO
 ![](http://imgur.com/0f6tkMB.png)
