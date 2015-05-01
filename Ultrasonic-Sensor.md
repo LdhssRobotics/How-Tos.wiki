@@ -41,3 +41,7 @@ For basic c++ programming go to [https://github.com/LdhssRobotics/How-Tos/wiki/B
 ![](http://imgur.com/CwvZHpS.png)
 
 This will print the distance of the sensor to the target onto the smartdashboard every time you move the joystick. Try moving the sensor away from the target and make sure that you are getting different readings each time you move the joystick. The **if statement** isn't too important. Removing the if statement will constantly be printing values to the smartdashboard.
+
+##This distance sensor is really useful in autonomous mode. You can make the robot position itself for the task needed.
+![](http://imgur.com/XMo6AQA.png)
+With this code, if the robot is set to autonomous, it will constantly be checking the distance from the target in front of the sensor. In the if statement, you can make the robot do multiple things.( eg. 2015 recycle rush, in autonomous you can position the robot in front of the totes and have it position itself perfectly then lift the box.)
