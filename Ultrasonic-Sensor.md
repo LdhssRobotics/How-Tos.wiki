@@ -45,3 +45,7 @@ This will print the distance of the sensor to the target onto the smartdashboard
 ##This distance sensor is really useful in autonomous mode. You can make the robot position itself for the task needed.
 ![](http://imgur.com/XMo6AQA.png)
 With this code, if the robot is set to autonomous, it will constantly be checking the distance from the target in front of the sensor. In the if statement, you can make the robot do multiple things.( eg. 2015 recycle rush, in autonomous you can position the robot in front of the totes and have it position itself perfectly then lift the box.)
+
+#Mounting the Sensor
+Remember that the sensor must be position perpendicular to the robot. You must measure the distance between the sensor to where you want to receive the distance. For example, if the robot is lifting a box, the sensor will measure the distance between itself and the box. Once that's done, your code must use this value to determine how far the robot must move in order to position itself. So if there are latches on the robot where it can hook onto the box, measure the distance between this latch and the sensor yourself and put it into the code. Next you would measure the distance from the front of the box to the hooking area to determine how far the robot must move to position itself with the latch and hooking area. 
+
