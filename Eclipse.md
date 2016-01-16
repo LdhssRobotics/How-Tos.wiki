@@ -1,6 +1,6 @@
 
 ![](http://i.imgur.com/S5Agtli.png)
-_By: Haowei Zheng (Hiceratops)_
+_By: Haowei Zheng (hw2zheng)_
 ##About
 
 ![](http://upload.wikimedia.org/wikipedia/en/thumb/5/55/Eclipse-logo-2014.svg/1280px-Eclipse-logo-2014.svg.png)
