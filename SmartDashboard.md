@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/S5Agtli.png)
-_By: Haowei Zheng (Hiceratops)_
+_By: Haowei Zheng (hw2zheng)_
 
 ##Why SmartDashboard?
 
@@ -21,7 +21,8 @@ Put_____ puts a widget on the SmartDashboard, which is labeled whatever value is
 
 For example, code which outputs the distance from the robot, in the example above, would be written like this:
 
-http://i.imgur.com/jqWAvbB.png
+![](http://i.imgur.com/jqWAvbB.png)
+
 
 This would output the range in inches, and update once every 0.05 seconds.
 
