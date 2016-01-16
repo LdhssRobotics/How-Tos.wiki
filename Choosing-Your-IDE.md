@@ -1,6 +1,6 @@
 
 ![](http://i.imgur.com/S5Agtli.png)
-_By: Haowei Zheng (Hiceratops)_
+_By: Haowei Zheng (hw2zheng)_
 
 
 ##About
