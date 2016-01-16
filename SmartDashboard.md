@@ -3,7 +3,6 @@ _By: Haowei Zheng (hw2zheng)_
 
 ##Why SmartDashboard?
 
-![](http://s3.amazonaws.com/screensteps_live/images/Wpilib/90078/1/rendered/1F5FECD6-3295-4391-9116-04AB4EA2CB73.png?AWSAccessKeyId=AKIAJRW37ULKKSXWY73Q&Expires=1430594969&Signature=gTdWxBT8H%2BeDgk0dbyHOHlYP7YI%3D)
 
 The SmartDashboard is a Java application made by FRC which can be used to send and receive data from the roboRIO while the robot is running, allowing users to dynamically view data from the robot. It includes many features, including a camera viewer and variable outputs. This makes for easier debugging and helps the driver better control the robot.
 
